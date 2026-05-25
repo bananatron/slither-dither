@@ -1,0 +1,5 @@
+/output/*
+!/output/.keep
+/source_images/*
+!/source_images/.keep
+.DS_Store
